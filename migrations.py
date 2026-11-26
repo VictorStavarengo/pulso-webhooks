@@ -312,7 +312,7 @@ def semear_demo() -> None:
                     status=PENDENTE,
                     erro="Timeout ao conectar no SMTP",
                     tentativas=2,
-                    proxima_tentativa_em=agora + timedelta(minutes=5),
+                    proxima_tentativa_em=agora + timedelta(minutes=30),
                     criado_em=agora - timedelta(minutes=20),
                 )
             )
